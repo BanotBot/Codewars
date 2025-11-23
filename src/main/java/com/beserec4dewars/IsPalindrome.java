@@ -30,8 +30,8 @@ public class IsPalindrome {
 
         System.out.print("Enter word to see if palindrome : ");
         String word = input.readLine();
-        IsPalindrome ispalindromeObj = new IsPalindrome();
         
+        IsPalindrome ispalindromeObj = new IsPalindrome();
         String reverse = ispalindromeObj.reverseString(word);
         
         if (reverse.equals(word)) {
