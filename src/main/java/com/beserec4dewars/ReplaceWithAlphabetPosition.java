@@ -29,12 +29,14 @@ public class ReplaceWithAlphabetPosition {
         
         int counter = 1;
         
+       
         List<Integer> list = new ArrayList<>();
         for (int i = 0; i < word.length(); i++) {
             char w = word.charAt(i);
             
-            counter = 1;
+            counter = 1; // reset every alphabet
             
+            // Get the alphabet
             for (char c = 'a'; c <= 'z'; c++) {
                 if (w == c) {
                     list.add(counter);
